@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-11-30",
   "team": {
     "name": "FC Kotva",
     "psmfName": "Kotva FC",
@@ -845,13 +845,23 @@
     },
     {
       "team": "Kotva FC",
-      "played": 9,
+      "played": 10,
       "won": 7,
       "drawn": 0,
-      "lost": 2,
-      "gf": 37,
-      "ga": 24,
+      "lost": 3,
+      "gf": 41,
+      "ga": 33,
       "points": 14
+    },
+    {
+      "team": "Inter Hostivař",
+      "played": 10,
+      "won": 6,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 49,
+      "ga": 18,
+      "points": 13
     },
     {
       "team": "Beránci FC",
@@ -864,16 +874,6 @@
       "points": 13
     },
     {
-      "team": "Inter Hostivař",
-      "played": 9,
-      "won": 5,
-      "drawn": 1,
-      "lost": 3,
-      "gf": 40,
-      "ga": 14,
-      "points": 11
-    },
-    {
       "team": "Taverners FC",
       "played": 10,
       "won": 4,
@@ -882,6 +882,16 @@
       "gf": 37,
       "ga": 32,
       "points": 9
+    },
+    {
+      "team": "Železní sokoli 1.FC",
+      "played": 10,
+      "won": 2,
+      "drawn": 4,
+      "lost": 4,
+      "gf": 24,
+      "ga": 39,
+      "points": 8
     },
     {
       "team": "Nejasná identita 1.HK",
@@ -902,16 +912,6 @@
       "gf": 24,
       "ga": 38,
       "points": 7
-    },
-    {
-      "team": "Železní sokoli 1.FC",
-      "played": 9,
-      "won": 1,
-      "drawn": 4,
-      "lost": 4,
-      "gf": 19,
-      "ga": 38,
-      "points": 6
     },
     {
       "team": "Deportivo bez Coruna B",
@@ -935,12 +935,12 @@
     },
     {
       "team": "Efficenza AC",
-      "played": 9,
+      "played": 10,
       "won": 2,
       "drawn": 0,
-      "lost": 7,
-      "gf": 13,
-      "ga": 38,
+      "lost": 8,
+      "gf": 14,
+      "ga": 43,
       "points": 4
     }
   ],
