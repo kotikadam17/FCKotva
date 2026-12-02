@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "team": {
     "name": "FC Kotva",
     "psmfName": "Kotva FC",
@@ -39,7 +39,7 @@
       "study": "",
       "instagram": "@kyselina1",
       "bio": "",
-      "apps": 7,
+      "apps": 8,
       "goals": 0,
       "previous": {
         "apps": 11,
@@ -58,7 +58,7 @@
       "study": "",
       "instagram": "@hejdukino",
       "bio": "",
-      "apps": 8,
+      "apps": 9,
       "goals": 9,
       "previous": {
         "apps": 11,
@@ -76,8 +76,8 @@
       "study": "",
       "instagram": "@matej_hykrda",
       "bio": "",
-      "apps": 9,
-      "goals": 4,
+      "apps": 10,
+      "goals": 5,
       "previous": {
         "apps": 11,
         "goals": 13
@@ -94,7 +94,7 @@
       "study": "",
       "instagram": "",
       "bio": "",
-      "apps": 7,
+      "apps": 8,
       "goals": 3,
       "previous": {
         "apps": 5,
@@ -148,7 +148,7 @@
       "study": "",
       "instagram": "@misapihera",
       "bio": "",
-      "apps": 6,
+      "apps": 7,
       "goals": 1,
       "previous": {
         "apps": 7,
@@ -166,8 +166,8 @@
       "study": "",
       "instagram": "@rat11y",
       "bio": "",
-      "apps": 2,
-      "goals": 1,
+      "apps": 3,
+      "goals": 2,
       "previous": {
         "apps": 3,
         "goals": 5
@@ -202,7 +202,7 @@
       "study": "",
       "instagram": "@maty.klapa",
       "bio": "",
-      "apps": 5,
+      "apps": 6,
       "goals": 1,
       "previous": {
         "apps": 10,
@@ -220,8 +220,8 @@
       "study": "",
       "instagram": "@vojta_polacekk",
       "bio": "",
-      "apps": 6,
-      "goals": 0,
+      "apps": 7,
+      "goals": 1,
       "previous": {
         "apps": 6,
         "goals": 0
@@ -238,8 +238,8 @@
       "study": "",
       "instagram": "@_martinszanto_",
       "bio": "",
-      "apps": 6,
-      "goals": 3,
+      "apps": 7,
+      "goals": 4,
       "previous": {
         "apps": 11,
         "goals": 12
@@ -256,7 +256,7 @@
       "study": "",
       "instagram": "@honza_zuzanek",
       "bio": "",
-      "apps": 4,
+      "apps": 5,
       "goals": 3,
       "previous": {
         "apps": 5,
@@ -795,10 +795,55 @@
         "černá",
         "bílá"
       ],
-      "score": null,
-      "halftime": null,
-      "scorers": [],
-      "report": ""
+      "score": [
+        9,
+        4
+      ],
+      "halftime": [
+        3,
+        4
+      ],
+      "scorers": [
+        {
+          "player": "lukas-rataj",
+          "minute": 12
+        },
+        {
+          "player": "martin-szanto",
+          "minute": 17
+        },
+        {
+          "player": "vojtech-polacek",
+          "minute": 19
+        },
+        {
+          "player": "matej-hykrda",
+          "minute": 21
+        }
+      ],
+      "report": "Inter Hostivař se postupně rozehrál a ve druhém poločase Kotvu jasně přehrál, což mu přineslo vysoké vítězství.",
+      "goalkeeper": "petr-pihera",
+      "best": "matej-hykrda",
+      "lineup": [
+        "petr-pihera",
+        "ondrej-hejduk",
+        "matej-hykrda",
+        "ludek-imramovsky",
+        "matyas-klapa",
+        "michal-pihera",
+        "vojtech-polacek",
+        "lukas-rataj",
+        "martin-szanto",
+        "jan-zuzanek"
+      ],
+      "captain": "martin-szanto",
+      "cards": [
+        {
+          "player": "martin-szanto",
+          "minute": 37,
+          "type": "yellow"
+        }
+      ]
     },
     {
       "id": "r11",
