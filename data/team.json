@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-07",
   "team": {
     "name": "FC Kotva",
     "psmfName": "Kotva FC",
@@ -870,82 +870,92 @@
   "table": [
     {
       "team": "Spartak Luban TJ",
-      "played": 10,
+      "played": 11,
       "won": 9,
       "drawn": 0,
-      "lost": 1,
-      "gf": 71,
-      "ga": 34,
+      "lost": 2,
+      "gf": 74,
+      "ga": 38,
       "points": 18
     },
     {
+      "team": "Kotva FC",
+      "played": 11,
+      "won": 8,
+      "drawn": 0,
+      "lost": 3,
+      "gf": 47,
+      "ga": 34,
+      "points": 16
+    },
+    {
       "team": "Piemonte Calcio",
-      "played": 10,
+      "played": 11,
       "won": 7,
       "drawn": 1,
-      "lost": 2,
-      "gf": 50,
-      "ga": 16,
+      "lost": 3,
+      "gf": 51,
+      "ga": 22,
       "points": 15
     },
     {
-      "team": "Kotva FC",
-      "played": 10,
-      "won": 7,
-      "drawn": 0,
-      "lost": 3,
-      "gf": 41,
-      "ga": 33,
-      "points": 14
-    },
-    {
       "team": "Inter Hostivař",
-      "played": 10,
+      "played": 11,
       "won": 6,
       "drawn": 1,
-      "lost": 3,
-      "gf": 49,
-      "ga": 18,
+      "lost": 4,
+      "gf": 50,
+      "ga": 20,
       "points": 13
     },
     {
       "team": "Beránci FC",
-      "played": 10,
+      "played": 11,
       "won": 6,
       "drawn": 1,
-      "lost": 3,
-      "gf": 57,
-      "ga": 34,
+      "lost": 4,
+      "gf": 61,
+      "ga": 41,
       "points": 13
     },
     {
       "team": "Taverners FC",
-      "played": 10,
-      "won": 4,
+      "played": 11,
+      "won": 5,
       "drawn": 1,
       "lost": 5,
-      "gf": 37,
-      "ga": 32,
-      "points": 9
-    },
-    {
-      "team": "Železní sokoli 1.FC",
-      "played": 10,
-      "won": 2,
-      "drawn": 4,
-      "lost": 4,
-      "gf": 24,
-      "ga": 39,
-      "points": 8
+      "gf": 39,
+      "ga": 33,
+      "points": 11
     },
     {
       "team": "Nejasná identita 1.HK",
-      "played": 10,
-      "won": 4,
+      "played": 11,
+      "won": 5,
       "drawn": 0,
       "lost": 6,
-      "gf": 23,
-      "ga": 40,
+      "gf": 30,
+      "ga": 44,
+      "points": 10
+    },
+    {
+      "team": "Železní sokoli 1.FC",
+      "played": 11,
+      "won": 2,
+      "drawn": 4,
+      "lost": 5,
+      "gf": 25,
+      "ga": 47,
+      "points": 8
+    },
+    {
+      "team": "Deportivo bez Coruna B",
+      "played": 11,
+      "won": 4,
+      "drawn": 0,
+      "lost": 7,
+      "gf": 42,
+      "ga": 81,
       "points": 8
     },
     {
@@ -959,24 +969,14 @@
       "points": 7
     },
     {
-      "team": "Deportivo bez Coruna B",
-      "played": 10,
-      "won": 3,
-      "drawn": 0,
-      "lost": 7,
-      "gf": 34,
-      "ga": 80,
-      "points": 6
-    },
-    {
       "team": "Real Holyně",
-      "played": 10,
-      "won": 2,
+      "played": 11,
+      "won": 3,
       "drawn": 1,
       "lost": 7,
-      "gf": 18,
-      "ga": 35,
-      "points": 5
+      "gf": 22,
+      "ga": 38,
+      "points": 7
     },
     {
       "team": "Efficenza AC",
