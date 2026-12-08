@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "team": {
     "name": "FC Kotva",
     "psmfName": "Kotva FC",
@@ -939,6 +939,16 @@
       "points": 10
     },
     {
+      "team": "Poloukes FC",
+      "played": 11,
+      "won": 4,
+      "drawn": 1,
+      "lost": 6,
+      "gf": 30,
+      "ga": 40,
+      "points": 9
+    },
+    {
       "team": "Železní sokoli 1.FC",
       "played": 11,
       "won": 2,
@@ -959,16 +969,6 @@
       "points": 8
     },
     {
-      "team": "Poloukes FC",
-      "played": 10,
-      "won": 3,
-      "drawn": 1,
-      "lost": 6,
-      "gf": 24,
-      "ga": 38,
-      "points": 7
-    },
-    {
       "team": "Real Holyně",
       "played": 11,
       "won": 3,
@@ -980,12 +980,12 @@
     },
     {
       "team": "Efficenza AC",
-      "played": 10,
+      "played": 11,
       "won": 2,
       "drawn": 0,
-      "lost": 8,
-      "gf": 14,
-      "ga": 43,
+      "lost": 9,
+      "gf": 16,
+      "ga": 49,
       "points": 4
     }
   ],
