@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "team": {
     "name": "FC Kotva",
     "psmfName": "Kotva FC",
@@ -39,7 +39,7 @@
       "study": "",
       "instagram": "@kyselina1",
       "bio": "",
-      "apps": 8,
+      "apps": 9,
       "goals": 0,
       "previous": {
         "apps": 11,
@@ -58,7 +58,7 @@
       "study": "",
       "instagram": "@hejdukino",
       "bio": "",
-      "apps": 9,
+      "apps": 10,
       "goals": 9,
       "previous": {
         "apps": 11,
@@ -76,7 +76,7 @@
       "study": "",
       "instagram": "@matej_hykrda",
       "bio": "",
-      "apps": 10,
+      "apps": 11,
       "goals": 5,
       "previous": {
         "apps": 11,
@@ -94,7 +94,7 @@
       "study": "",
       "instagram": "",
       "bio": "",
-      "apps": 8,
+      "apps": 9,
       "goals": 3,
       "previous": {
         "apps": 5,
@@ -112,8 +112,8 @@
       "study": "",
       "instagram": "@tomas_kollert",
       "bio": "",
-      "apps": 7,
-      "goals": 6,
+      "apps": 8,
+      "goals": 7,
       "previous": {
         "apps": 9,
         "goals": 3
@@ -130,8 +130,8 @@
       "study": "",
       "instagram": "@_kotikadam",
       "bio": "",
-      "apps": 8,
-      "goals": 6,
+      "apps": 9,
+      "goals": 7,
       "previous": {
         "apps": 9,
         "goals": 9
@@ -166,8 +166,8 @@
       "study": "",
       "instagram": "@rat11y",
       "bio": "",
-      "apps": 3,
-      "goals": 2,
+      "apps": 4,
+      "goals": 3,
       "previous": {
         "apps": 3,
         "goals": 5
@@ -202,7 +202,7 @@
       "study": "",
       "instagram": "@maty.klapa",
       "bio": "",
-      "apps": 6,
+      "apps": 7,
       "goals": 1,
       "previous": {
         "apps": 10,
@@ -220,7 +220,7 @@
       "study": "",
       "instagram": "@vojta_polacekk",
       "bio": "",
-      "apps": 7,
+      "apps": 8,
       "goals": 1,
       "previous": {
         "apps": 6,
@@ -238,8 +238,8 @@
       "study": "",
       "instagram": "@_martinszanto_",
       "bio": "",
-      "apps": 7,
-      "goals": 4,
+      "apps": 8,
+      "goals": 7,
       "previous": {
         "apps": 11,
         "goals": 12
@@ -256,7 +256,7 @@
       "study": "",
       "instagram": "@honza_zuzanek",
       "bio": "",
-      "apps": 5,
+      "apps": 6,
       "goals": 3,
       "previous": {
         "apps": 5,
@@ -861,10 +861,58 @@
         "vínová",
         "bílá"
       ],
-      "score": null,
-      "halftime": null,
-      "scorers": [],
-      "report": ""
+      "score": [
+        6,
+        1
+      ],
+      "halftime": [
+        4,
+        0
+      ],
+      "scorers": [
+        {
+          "player": "martin-szanto",
+          "minute": 1
+        },
+        {
+          "player": "lukas-rataj",
+          "minute": 7
+        },
+        {
+          "player": "tomas-kollert",
+          "minute": 14
+        },
+        {
+          "player": "martin-szanto",
+          "minute": 28
+        },
+        {
+          "player": "martin-szanto",
+          "minute": 58
+        },
+        {
+          "player": "adam-kotik",
+          "minute": 60
+        }
+      ],
+      "report": "Ze hry měli více hosté, ale nedokázali proměňovat šance a tak domácí zvítězili poměrně jednoznačně.",
+      "goalkeeper": "petr-pihera",
+      "best": "martin-szanto",
+      "lineup": [
+        "petr-pihera",
+        "ondrej-hejduk",
+        "matej-hykrda",
+        "ludek-imramovsky",
+        "matyas-klapa",
+        "tomas-kollert",
+        "adam-kotik",
+        "vojtech-polacek",
+        "lukas-rataj",
+        "martin-szanto",
+        "jan-zuzanek"
+      ],
+      "captain": "martin-szanto",
+      "cards": []
     }
   ],
   "table": [
